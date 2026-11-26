@@ -43,7 +43,7 @@ $data = mysqli_query($conn, "SELECT peminjaman.*, alat.nama FROM peminjaman JOIN
 </nav>
 
 <div class="container mt-4">
-    <h3>Pengembalain Alat</h3>
+    <h3>Pengembalian Alat</h3>
 
     <?php if (isset($_GET['sukses'])) { ?>
         <div class="alert alert-success">Alat berhasil dikembalikan.</div>
