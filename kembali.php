@@ -85,7 +85,7 @@ $data = mysqli_query($conn, "SELECT peminjaman.*, alat.nama FROM peminjaman JOIN
     </table>
 </div>
 
-<footer class="text-center text-muted mt-5 mb-3">&copy; 2023 Lab Teknik Komputer - Politeknik Negeri Medan</footer>
+<footer class="text-center text-muted mt-5 mb-3">&copy; 2026 Lab Teknik Komputer - Politeknik Negeri Medan</footer>
 
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
