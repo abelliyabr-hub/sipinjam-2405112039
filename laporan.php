@@ -43,7 +43,7 @@ $total = 0;
                 <th>NIM</th>
                 <th>Alat</th>
                 <th>Tgl Pinjam</th>
-                <th>Tgl Kembli</th>
+                <th>Tgl Kembali</th>
                 <th>Status</th>
                 <th>Denda</th>
             </tr>
