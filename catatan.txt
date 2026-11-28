@@ -10,3 +10,4 @@ cara pakai:
 TODO:
 - fitur cetak pdf
 - login admin
+Riwayat perubahan dicatat dengan Git sejak September 2026.
