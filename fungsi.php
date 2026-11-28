@@ -9,7 +9,7 @@ define('DENDA_PER_HARI', 5000);
 function format_tanggal($tgl) {
     $bulan = array('Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember');
     $x = explode('-', $tgl);
-    return $x[2] . ' ' . $bulan[(int)$x[1]] . ' ' . $x[0];
+    return $x[2] . ' ' . $bulan[(int)$x[1] - 1] . ' ' . $x[0];
 }
 
 // hitung denda keterlambatan
