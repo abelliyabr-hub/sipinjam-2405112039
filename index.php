@@ -54,7 +54,10 @@ while ($r = mysqli_fetch_assoc($q)) {
 <div class="container mt-4">
     <h3>Sistem Peminjman Alat Laboratorium</h3>
     <p class="text-muted">Laboratorium Teknik Komputer - Jam layanan 08.00-16.00 WIB</p>
-
+<div class="alert alert-info" role="alert">
+    <h5>Selamat Datang di SiPinjam!</h5>
+    <p class="mb-0">Silahkan gunakan sistem ini untuk melihat data alat, melakukan peminjaman, dan mengelola pengembalian alat laboratorium.</p>
+</div>
     <div class="row">
         <div class="col-md-4">
             <div class="card text-white bg-info mb-3">
